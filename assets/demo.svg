@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="480" rx="12" fill="url(#tbg)" stroke="#2a2a4a" stroke-width="1.5"/>
+  <rect width="600" height="36" rx="12" fill="#0d0d1a"/>
+  <rect y="24" width="600" height="12" fill="#0d0d1a"/>
+  <circle cx="18" cy="18" r="5.5" fill="#ff5f57"/>
+  <circle cx="36" cy="18" r="5.5" fill="#febc2e"/>
+  <circle cx="54" cy="18" r="5.5" fill="#28c840"/>
+  <text x="300" y="22" text-anchor="middle" fill="#555" font-family="monospace" font-size="11">main.py — python3</text>
+
+  <g font-family="monospace" font-size="12.5">
+    <text x="18" y="62" fill="#F97316" font-size="11">╔══════════════════════════════════════════════════╗</text>
+    <text x="18" y="78" fill="#F97316" font-size="11">║<tspan fill="white" font-weight="700">             🧮  CALCULADORA  PYTHON              </tspan>║</text>
+    <text x="18" y="94" fill="#F97316" font-size="11">╠══════════════════════════════════════════════════╣</text>
+    <text x="18" y="110" fill="#F97316" font-size="11">║                                                  ║</text>
+    <text x="18" y="126" fill="#F97316" font-size="11">║  <tspan fill="#666">[</tspan><tspan fill="#22C55E">1</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Soma</tspan>          <tspan fill="#666">[</tspan><tspan fill="#22C55E">5</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Potência</tspan>           ║</text>
+    <text x="18" y="142" fill="#F97316" font-size="11">║  <tspan fill="#666">[</tspan><tspan fill="#22C55E">2</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Subtração</tspan>     <tspan fill="#666">[</tspan><tspan fill="#22C55E">6</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Raiz Quadrada</tspan>      ║</text>
+    <text x="18" y="158" fill="#F97316" font-size="11">║  <tspan fill="#666">[</tspan><tspan fill="#22C55E">3</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Multiplicação</tspan> <tspan fill="#666">[</tspan><tspan fill="#22C55E">7</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Porcentagem</tspan>        ║</text>
+    <text x="18" y="174" fill="#F97316" font-size="11">║  <tspan fill="#666">[</tspan><tspan fill="#22C55E">4</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Divisão</tspan>       <tspan fill="#666">[</tspan><tspan fill="#22C55E">8</tspan><tspan fill="#666">]</tspan><tspan fill="#E2E8F0"> Científica ⚡</tspan>      ║</text>
+    <text x="18" y="190" fill="#F97316" font-size="11">║                                                  ║</text>
+    <text x="18" y="206" fill="#F97316" font-size="11">║  <tspan fill="#666">[</tspan><tspan fill="#EAB308">9</tspan><tspan fill="#666">]</tspan><tspan fill="#888"> Histórico</tspan>     <tspan fill="#666">[</tspan><tspan fill="#EF4444">0</tspan><tspan fill="#666">]</tspan><tspan fill="#888"> Sair</tspan>               ║</text>
+    <text x="18" y="222" fill="#F97316" font-size="11">╚══════════════════════════════════════════════════╝</text>
+
+    <text x="18" y="252" fill="#F97316">→ <tspan fill="#94A3B8">Escolha:</tspan> <tspan fill="white">3</tspan></text>
+    <text x="18" y="272" fill="#94A3B8">  1º número: <tspan fill="white">21</tspan></text>
+    <text x="18" y="292" fill="#94A3B8">  2º número: <tspan fill="white">2</tspan></text>
+    <text x="18" y="318" fill="#22C55E" font-weight="700">  ✅  21 × 2 = 42</text>
+
+    <text x="18" y="348" fill="#F97316">→ <tspan fill="#94A3B8">Escolha:</tspan> <tspan fill="white">8</tspan></text>
+    <text x="18" y="372" fill="#60A5FA" font-size="11">  ┌────────────────────────────────────────┐</text>
+    <text x="18" y="388" fill="#60A5FA" font-size="11">  │<tspan fill="white" font-weight="700">        ⚡  MODO CIENTÍFICO             </tspan>│</text>
+    <text x="18" y="404" fill="#60A5FA" font-size="11">  └────────────────────────────────────────┘</text>
+    <text x="18" y="424" fill="#F97316">  → <tspan fill="#94A3B8">Função:</tspan> <tspan fill="white">1</tspan></text>
+    <text x="18" y="444" fill="#94A3B8">  Ângulo (graus): <tspan fill="white">90</tspan></text>
+    <text x="18" y="468" fill="#22C55E" font-weight="700">  ✅  sin(90°) = 1</text>
+  </g>
+</svg>
